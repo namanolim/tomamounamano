@@ -14,6 +14,20 @@ body {
   padding: 20px;
 }
 
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #c46262;
+  font-weight: bold;
+}
+
 h1 {
   text-align: center;
   margin-bottom: 20px;
